@@ -45,7 +45,7 @@ Once the data preparation is complete, download 'EIC_simulations&realdata.R' and
    
 Reproduces results presented in Subsection 6.1 and Figure 6.
 
-5. Real data: Incomes
+4. Real data: Incomes
    
 Reproduces results presented in Subsection 6.2, Table 2 and Figure 7.
 
