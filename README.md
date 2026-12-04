@@ -47,7 +47,7 @@ Reproduces results presented in Subsection 6.1 and Figure 6.
 
 5. Real data: Incomes
    
-Reproduces results presented in Subsection 6.1, Table 2 and Figure 7.
+Reproduces results presented in Subsection 6.2, Table 2 and Figure 7.
 
 ### Additional information
 
