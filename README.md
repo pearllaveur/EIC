@@ -7,19 +7,17 @@ Second, an EIC estimator and two tail inequality estimators are proposed, for wh
 ## Usage 
 Do not forget to install the required packages.
 
-## To reproduce the simulations part 
+## To reproduce the simulations part (Section 5)
 
-Download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script:
+Download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script to reproduce Figures 4 et 5.
 
 1. General statistical functions
 2. Simulations
 
-## To reproduce the real data part 
-
-The real data analysis requires running two scripts in the following order.
+## To reproduce the real data part (Section 6)
 
 ### Step 1: Prepare the data
-Download and execute 'Real_data_preparation.R' This script prepares the data sets required for the real data analysis in Section 6 and saves them in .rds format. It consists of two main parts:
+Download and execute 'Real_data_preparation.R' This script prepares the data sets required for the real data analysis and saves them in .rds format. It consists of two main parts:
 
 1. CO2 emissions and GDP-based carbon intensity world countries
 
@@ -40,8 +38,18 @@ The synthetic income data sets for the different countries are provided by the E
 
 The script prepares the income data sets used in Subsection 6.2 and saves the resulting data set for each country as 'country.rds'.
 
-### Step 2: Run the real data analysis
-Once the data preparation is complete, download 
+### Step 2: Run the analysis
+Once the data preparation is complete, download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script:
+
+3. Real data: GHG per GDP
+Reproduces results presented in Subsection 6.1 and Figure 6.
+
+4. Real data: Incomes
+Reproduces results presented in Subsection 6.1, Table 2 and Figure 7.
+
+### Additional information
+
+The R code is extensively commented and guides the user through each step of the analysis. In particular, instructions are provided to facilitate modifications of the parameter alpha considered in the EIC and the inequality indices.
 
 **Reference**:
 
