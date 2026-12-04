@@ -53,7 +53,7 @@ The R code is extensively commented and guides the user through each step of the
 
 **Reference**:
 
-![image alt="image" width="20%" height="auto"](EIC_incomes.pdf)
+![image alt="image" width="20%" height="auto"](EIC_income.png)
 
 
 <div align="center">
