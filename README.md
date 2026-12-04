@@ -57,7 +57,7 @@ The R code is extensively commented and guides the user through each step of the
 
 - J. El-methni, S. Girard & P. Laveur, "An extreme-value approach to measuring inequality",
 - A. Usseglio-Carleve. Expectrem: Bias-reduced estimation of extreme value index and extreme quantiles, expectiles and Expected Shortfalls, 2026. R package version 0.1.0. Available at https://github.com/AntoineUC/Expectrem.
-- M. Crippa, D. Guizzardi, F. Pagani, M. Banja, M. Muntean, R. Quadrelli, A. Risquez Martin, P. Taghavi-Moharamli, G. Grassi, S. Rossi, J. Melo, D. Oom, A. Branco, M. Suarez Moreno, J. Sedano, F. San-Miguel, G. Manca, E. Pisoni, and F. Pekar. Ghg emissions of all world countries – jrc/iea 2025 report. Technical report, European Commission, Joint Research Centre, Luxembourg, 2025.
+- M. Crippa, D. Guizzardi, F. Pagani, M. Banja, M. Muntean, R. Quadrelli, A. Risquez Martin, P. Taghavi-Moharamli, G. Grassi, S. Rossi, J. Melo, D. Oom, A. Branco, M. Suarez Moreno, J. Sedano, F. San-Miguel, G. Manca, E. Pisoni & F. Pekar. Ghg emissions of all world countries – jrc/iea 2025 report. Technical report, European Commission, Joint Research Centre, Luxembourg, 2025.
 
 ![image alt="image" width="20%" height="auto"](EIC_income.png)
 
