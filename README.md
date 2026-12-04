@@ -9,13 +9,18 @@ Do not forget to install the required packages.
 
 ### To reproduce the simulations part 
 
+Download 'EIC_TEG_realdata_and_simulations.R' and execute
+
+- 1. General statistical functions
+- 2. Simulations
+
 ### To reproduce the real data part 
 
 **Reference**:
 
-![image alt="image" width="20%" height="auto"]()
+![image alt="image" width="20%" height="auto"](EIC_incomes.pdf)
 
 
 <div align="center">
-<i>Caption.</i>
+<i> EIC estimates associated with the excess Gini index estimator $EeG_{\alpha=2}$ on income data sets (see Subsection 6.2). Synthetic European incomes: Austria (red), Belgium (blue), Finland (green), France (purple), Greece (orange), Italy (black) and Netherlands (pink). African incomes: Namibia (grey) and South Africa (light blue).</i>
 </div>
