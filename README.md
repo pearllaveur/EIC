@@ -7,14 +7,41 @@ Second, an EIC estimator and two tail inequality estimators are proposed, for wh
 ## Usage 
 Do not forget to install the required packages.
 
-### To reproduce the simulations part 
+## To reproduce the simulations part 
 
-Download 'EIC_TEG_realdata_and_simulations.R' and execute
+Download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script:
 
 1. General statistical functions
 2. Simulations
 
-### To reproduce the real data part 
+## To reproduce the real data part 
+
+The real data analysis requires running two scripts in the following order.
+
+### Step 1: Prepare the data
+Download and execute 'Real_data_preparation.R' This script prepares the data sets required for the real data analysis in Section 6 and saves them in .rds format. It consists of two main parts:
+
+1. CO2 emissions and GDP-based carbon intensity world countries
+
+The data preparation relies on the EDGAR (Emissions Database for Global Atmospheric Research) 2025 dataset, published by the European Commission's Joint Research Centre (JRC).
+
+Source: Crippa, M., Guizzardi, D., Pagani, F., Banja, M., Muntean, M., et al. (2025). GHG emissions of all world countries - 2025 Report. Publications Office of the European Union, Luxembourg.
+DOI: https://doi.org/10.2760/9816914
+Dataset: EDGAR_2025_GHG (2025)
+Download page: https://edgar.jrc.ec.europa.eu/report_2025#data_download
+
+The original Excel workbook used is 'EDGAR_2025_GHG_booklet_2025.xlsx'. Two worksheets are required: 'GHG_per_GDP_by_country': GHG emission intensity per GDP and 'GHG_totals_by_country': total GHG emissions by country.
+
+The script prepares the GHG emissions relative to GDP used in Subsection 6.1 and saves the resulting data set as 'CO2perGDP_2024_final.rds'.
+
+2. Synthetic income data sets
+
+The synthetic income data sets for the different countries are provided by the Expectrem R package available at https://github.com/AntoineUC/Expectrem.
+
+The script prepares the income data sets used in Subsection 6.2 and saves the resulting data set for each country as 'country.rds'.
+
+### Step 2: Run the real data analysis
+Once the data preparation is complete, download 
 
 **Reference**:
 
