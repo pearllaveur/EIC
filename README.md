@@ -24,8 +24,11 @@ Download and execute 'Real_data_preparation.R' This script prepares the data set
 The data preparation relies on the EDGAR (Emissions Database for Global Atmospheric Research) 2025 dataset, published by the European Commission's Joint Research Centre (JRC).
 
 Source: Crippa, M., Guizzardi, D., Pagani, F., Banja, M., Muntean, M., et al. (2025). GHG emissions of all world countries - 2025 Report. Publications Office of the European Union, Luxembourg.
+
 DOI: https://doi.org/10.2760/9816914
+
 Dataset: EDGAR_2025_GHG (2025)
+
 Download page: https://edgar.jrc.ec.europa.eu/report_2025#data_download
 
 The original Excel workbook used is 'EDGAR_2025_GHG_booklet_2025.xlsx'. Two worksheets are required: 'GHG_per_GDP_by_country': GHG emission intensity per GDP and 'GHG_totals_by_country': total GHG emissions by country.
