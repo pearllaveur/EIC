@@ -42,18 +42,28 @@ The script prepares the income data sets used in Subsection 6.2 and saves the re
 Once the data preparation is complete, download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script:
 
 3. Real data: GHG per GDP
+   
 Reproduces results presented in Subsection 6.1 and Figure 6.
 
-4. Real data: Incomes
+5. Real data: Incomes
+   
 Reproduces results presented in Subsection 6.1, Table 2 and Figure 7.
 
 ### Additional information
 
 The R code is extensively commented and guides the user through each step of the analysis. In particular, instructions are provided to facilitate modifications of the parameter alpha considered in the EIC and the inequality indices.
 
-**Reference**:
+**References**:
 
-![image alt="image" width="20%" height="auto"](EIC_income.png)
+- J. El-methni, S. Girard & P. Laveur, "An extreme-value approach to measuring inequality",
+- A. Usseglio-Carleve. Expectrem: Bias-reduced estimation of extreme value index and extreme quantiles, expectiles and Expected Shortfalls, 2026. R package version 0.1.0. Available at https://github.com/AntoineUC/Expectrem.
+- M. Crippa, D. Guizzardi, F. Pagani, M. Banja, M. Muntean, R. Quadrelli, A. Risquez Martin,
+P. Taghavi-Moharamli, G. Grassi, S. Rossi, J. Melo, D. Oom, A. Branco, M. Suarez Moreno,
+J. Sedano, F. San-Miguel, G. Manca, E. Pisoni, and F. Pekar. Ghg emissions of all world countries –
+jrc/iea 2025 report. Technical report, European Commission, Joint Research Centre, Luxembourg,
+2025.
+
+![image alt="image" width="10%" height="auto"](EIC_income.png)
 
 
 <div align="center">
