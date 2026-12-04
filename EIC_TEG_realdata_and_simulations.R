@@ -30,7 +30,7 @@ EGhat <- function(x, alpha) {
 #
 # Computes the Excess extended Gini estimator for p = 1/n, ..., n
 # and asymptotic pointwise confidence bounds (optional, evi is needed)
-# associated with the direct tail extended Gini estimator.
+# associated with the direct tail extended Gini estimator, assuming a zero bias.
 EEGhat <- function(x, alpha, evi = NA_real_) {
   if (!is.numeric(x) || length(x) < 2L ||
       any(!is.finite(x))) {
