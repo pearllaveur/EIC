@@ -9,7 +9,7 @@ Do not forget to install the required packages.
 
 ## To reproduce the simulations part (Section 5)
 
-Download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script to reproduce Figures 4 et 5.
+Download 'EIC_simulations&realdata.R' and execute the following sections of the script to reproduce Figures 4 et 5.
 
 1. General statistical functions
 2. Simulations
@@ -39,7 +39,7 @@ The synthetic income data sets for the different countries are provided by the E
 The script prepares the income data sets used in Subsection 6.2 and saves the resulting data set for each country as 'country.rds'.
 
 ### Step 2: Run the analysis
-Once the data preparation is complete, download 'EIC_TEG_realdata_and_simulations.R' and execute the following sections of the script:
+Once the data preparation is complete, download 'EIC_simulations&realdata.R' and execute the following sections of the script:
 
 3. Real data: GHG per GDP
    
